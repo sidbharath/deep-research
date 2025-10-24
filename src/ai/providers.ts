@@ -21,6 +21,9 @@ export const o3MiniModel = openai('o3-mini', {
   reasoningEffort: 'medium',
   structuredOutputs: true,
 });
+export const gpt5Model = openai('gpt-5', {
+  structuredOutputs: true,
+});
 
 const MinChunkSize = 140;
 const encoder = getEncoding('o200k_base');
