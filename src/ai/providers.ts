@@ -31,8 +31,7 @@ const customModel = process.env.CUSTOM_MODEL
 
 // Models
 
-const o3MiniModel = openai?.('o3-mini', {
-  reasoningEffort: 'medium',
+const gpt5Model = openai?.('gpt-5', {
   structuredOutputs: true,
 });
 
@@ -50,7 +49,7 @@ export function getModel(): LanguageModelV1 {
     return customModel;
   }
 
-  const model = deepSeekR1Model ?? o3MiniModel;
+  const model = deepSeekR1Model ?? gpt5Model;
   if (!model) {
     throw new Error('No model found');
   }

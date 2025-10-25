@@ -79,7 +79,7 @@ flowchart TB
 - Node.js environment
 - API keys for:
   - Firecrawl API (for web search and content extraction)
-  - OpenAI API (for o3 mini model)
+  - OpenAI API (for GPT-5 model)
 
 ## Setup
 
@@ -164,7 +164,7 @@ Deep research performs great on R1! We use [Fireworks](http://fireworks.ai) as t
 FIREWORKS_KEY="api_key"
 ```
 
-The system will automatically switch over to use R1 instead of `o3-mini` when the key is detected.
+The system will automatically switch over to use R1 instead of `gpt-5` when the key is detected.
 
 ### Custom endpoints and models
 
